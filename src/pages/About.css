@@ -1,0 +1,49 @@
+.about {
+    padding: 100px 60px;
+    background-color: #020617;
+}
+
+.section-title {
+    font-size: 36px;
+    margin-bottom: 40px;
+    color: #38bdf8;
+}
+
+.about-content {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 40px;
+}
+
+.about-text p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #cbd5f5;
+    margin-bottom: 20px;
+}
+
+.about-info {
+    display: grid;
+    gap: 20px;
+}
+
+.info-box {
+    background-color: #0f172a;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.info-box h3 {
+    color: #38bdf8;
+    margin-bottom: 8px;
+}
+
+.info-box p {
+    color: #e5e7eb;
+}
+
+@media (max-width: 768px) {
+    .about-content {
+        grid-template-columns: 1fr;
+    }
+}
